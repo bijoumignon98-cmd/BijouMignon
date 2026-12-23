@@ -370,19 +370,29 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 .nm-b{margin:0;font-size:15px;line-height:2.1;color:var(--mute);text-align:left}
 @media (min-width:700px){.nm-b{text-align:center}}
 .later{background:linear-gradient(180deg,var(--ink),var(--wine2) 50%,var(--ink2))}
-.later-in{max-width:880px;margin:0 auto}
-.later h2{margin:0;text-align:center;font-family:var(--serif);font-weight:700;font-size:clamp(23px,3.6vw,42px);line-height:1.7;letter-spacing:.06em}
+.later-in{max-width:980px;margin:0 auto}
+.later h2{margin:0;text-align:center;font-family:var(--serif);font-weight:700;font-size:clamp(25px,3.8vw,44px);line-height:1.6;letter-spacing:.05em}
 .later h2 span{display:inline-block}
-.later-lead{margin:28px auto 0;max-width:34em;color:var(--mute)}
-.later-steps{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,72px);margin:64px 0 0;padding:0;list-style:none}
-.later-steps::before{content:"";position:absolute;left:0;right:0;top:32px;height:1px;background:linear-gradient(90deg,var(--gold2),var(--rose))}
-.later-steps .when{position:relative;display:inline-flex;align-items:center;justify-content:center;width:64px;height:64px;border:1px solid var(--gold);border-radius:50%;background:var(--wine2);font-family:var(--serif);font-size:16px;color:var(--gold)}
-.later-steps h3{margin:22px 0 10px;font-family:var(--serif);font-size:20px;line-height:1.7;letter-spacing:.04em}
-.later-steps p{margin:0;color:var(--mute);font-size:15px}
-.later-end{margin:60px 0 0;text-align:center;font-family:var(--serif);font-size:clamp(17px,2vw,22px);line-height:2;letter-spacing:.04em}
+.later h2 em{font-style:normal;color:var(--rose)}
+.later-wish{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 16px;margin:36px 0 0;padding:0;list-style:none}
+.later-wish li{padding:8px 22px;border:1px solid var(--gold2);border-radius:999px;background:rgba(214,180,122,.08);font-family:var(--serif);font-weight:700;font-size:17px;letter-spacing:.04em;color:var(--gold)}
+.later-lead{margin:22px auto 0;max-width:34em;font-size:17px;text-align:center}
+.later-lead span{display:inline-block}
+.later-steps{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin:56px 0 0;padding:0;list-style:none}
+.later-steps li{position:relative;display:flex;flex-direction:column;border:1px solid var(--line);border-radius:14px;background:#1C1015}
+.later-steps li+li{border-color:var(--gold2)}
+.later-steps li+li::before{content:"";position:absolute;left:-36px;top:50%;width:14px;height:14px;border-top:2px solid var(--gold);border-right:2px solid var(--gold);transform:translateY(-50%) rotate(45deg)}
+.later-steps figure{position:relative;margin:0;aspect-ratio:5/4;overflow:hidden;border-radius:13px 13px 0 0}
+.later-steps img{width:100%;height:100%;object-fit:cover}
+.later-steps .when{position:absolute;left:16px;bottom:16px;padding:4px 20px;border-radius:999px;background:var(--ink);border:1px solid var(--gold);font-family:var(--serif);font-weight:700;font-size:17px;letter-spacing:.1em;color:var(--gold)}
+.later-steps .tx{padding:24px 26px 30px}
+.later-steps h3{margin:0 0 10px;font-family:var(--serif);font-size:clamp(19px,2vw,22px);line-height:1.6;letter-spacing:.03em}
+.later-steps p{margin:0;font-size:16px;color:#DCCCD1}
+.later-steps b{font-weight:700;color:#FF8FAC}
+.later-end{margin:56px 0 0;text-align:center;font-family:var(--serif);font-weight:700;font-size:clamp(18px,2.2vw,23px);line-height:1.9;letter-spacing:.03em}
 .later-end span{display:inline-block}
-.later .small{margin:20px 0 0;text-align:center;font-size:12px;color:#A08C94}
-@media (max-width:700px){.later-steps{grid-template-columns:1fr;gap:40px;margin-top:48px}.later-steps li{display:grid;grid-template-columns:64px 1fr;gap:20px}.later-steps h3{margin-top:14px;font-size:18px}.later-steps::before{left:32px;right:auto;top:8px;bottom:60px;width:1px;height:auto;background:linear-gradient(var(--gold2),var(--rose))}}
+.later .small{margin:18px 0 0;text-align:center;font-size:13px;color:var(--mute)}
+@media (max-width:700px){.later-steps{grid-template-columns:1fr;gap:52px;margin-top:44px}.later-steps li+li::before{left:50%;top:-36px;transform:translateX(-50%) rotate(135deg)}}
 </style>
 </head>
 <body>
@@ -505,11 +515,12 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 <!-- LATER（卒業したあとのこと） -->
 <section class="sec later" id="later">
   <div class="wrap later-in">
-    <h2 class="rv"><span>いつか夜を卒業しても、</span><br><span>あなたの名前が</span><span>力になるように。</span></h2>
-    <p class="later-lead rv">自分のお店を持ちたい。ブランドをつくりたい。そう思ったときに、あなたのことをもう知っている人がいたら、きっと心強いはずです。</p>
+    <h2 class="rv"><span>いつか夜を卒業しても、</span><br><span><em>あなたの名前</em>が</span><span>力になるように。</span></h2>
+    <ul class="later-wish rv"><li>自分のお店を持ちたい。</li><li>ブランドをつくりたい。</li></ul>
+    <p class="later-lead rv"><span>そう思ったときに、</span><span>あなたのことを</span><span>もう知っている人がいたら、</span><span>きっと心強いはずです。</span></p>
     <ol class="later-steps">
-      <li class="rv"><span class="when">今</span><div><h3>会いに来てもらうきっかけに</h3><p>話し方や人柄が伝わるリールで、まずは今のお店での指名につなげます。</p></div></li>
-      <li class="rv"><span class="when">いつか</span><div><h3>新しいことを始める日の土台に</h3><p>リールを見てあなたを好きになってくれた人に、次に始めることも、自分の言葉で届けられます。</p></div></li>
+      <li class="rv"><figure><img src="img/later-now.jpg" alt="夜の街をドレスで歩く後ろ姿" loading="lazy"><span class="when">今</span></figure><div class="tx"><h3>会いに来てもらうきっかけに</h3><p>話し方や人柄が伝わるリールで、まずは<b>今のお店での指名</b>につなげます。</p></div></li>
+      <li class="rv"><figure><img src="img/later-someday.jpg" alt="明るい街を歩く後ろ姿" loading="lazy"><span class="when">いつか</span></figure><div class="tx"><h3>新しいことを始める日の土台に</h3><p>リールを見て<b>あなたを好きになってくれた人</b>に、次に始めることも、自分の言葉で届けられます。</p></div></li>
     </ol>
     <p class="later-end rv"><span>まだ何も決まっていなくても大丈夫。</span><br><span>やってみたいことがあれば、</span><span>撮影のときに聞かせてください。</span></p>
     <p class="small rv">フォロワーの数や、その後のお仕事の成果をお約束するものではありません。</p>
