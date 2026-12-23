@@ -369,6 +369,20 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 .nm-w{display:flex;justify-content:center;gap:clamp(20px,5vw,56px);margin:0 0 28px;flex-wrap:wrap}.nm-w div{display:flex;align-items:baseline;gap:12px}.nm-w dt i{font-family:var(--latin);font-style:italic;font-size:22px;color:var(--gold)}.nm-w dd{margin:0;font-size:14px;color:var(--cream)}
 .nm-b{margin:0;font-size:15px;line-height:2.1;color:var(--mute);text-align:left}
 @media (min-width:700px){.nm-b{text-align:center}}
+.later{background:linear-gradient(180deg,var(--ink),var(--wine2) 50%,var(--ink2))}
+.later-in{max-width:880px;margin:0 auto}
+.later h2{margin:0;text-align:center;font-family:var(--serif);font-weight:700;font-size:clamp(23px,3.6vw,42px);line-height:1.7;letter-spacing:.06em}
+.later h2 span{display:inline-block}
+.later-lead{margin:28px auto 0;max-width:34em;color:var(--mute)}
+.later-steps{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,72px);margin:64px 0 0;padding:0;list-style:none}
+.later-steps::before{content:"";position:absolute;left:0;right:0;top:32px;height:1px;background:linear-gradient(90deg,var(--gold2),var(--rose))}
+.later-steps .when{position:relative;display:inline-flex;align-items:center;justify-content:center;width:64px;height:64px;border:1px solid var(--gold);border-radius:50%;background:var(--wine2);font-family:var(--serif);font-size:16px;color:var(--gold)}
+.later-steps h3{margin:22px 0 10px;font-family:var(--serif);font-size:20px;line-height:1.7;letter-spacing:.04em}
+.later-steps p{margin:0;color:var(--mute);font-size:15px}
+.later-end{margin:60px 0 0;text-align:center;font-family:var(--serif);font-size:clamp(17px,2vw,22px);line-height:2;letter-spacing:.04em}
+.later-end span{display:inline-block}
+.later .small{margin:20px 0 0;text-align:center;font-size:12px;color:#A08C94}
+@media (max-width:700px){.later-steps{grid-template-columns:1fr;gap:40px;margin-top:48px}.later-steps li{display:grid;grid-template-columns:64px 1fr;gap:20px}.later-steps h3{margin-top:14px;font-size:18px}.later-steps::before{left:32px;right:auto;top:8px;bottom:60px;width:1px;height:auto;background:linear-gradient(var(--gold2),var(--rose))}}
 </style>
 </head>
 <body>
@@ -485,6 +499,20 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
       <div class="svc-item rv"><figure><img src="img/profile.jpg" alt="プロフィール画面を表示したスマホを持つ手" loading="lazy"></figure><h3>見た人に、あなたを<br>覚えてもらえるように</h3><p>どんな人に見てほしいか、どんな雰囲気で見せたいかを決めて、アカウント全体の方向性をそろえます。</p></div>
       <div class="svc-item rv"><figure><img src="img/review.jpg" alt="ノートにグラフを書いた夜のデスク" loading="lazy"></figure><h3>毎月、数字を見て<br>次の企画を決めます</h3><p>再生数、フォロワー、DMの件数、SNSを見て来たお客さまの数を記録して、翌月の企画に活かします。</p></div>
     </div>
+  </div>
+</section>
+
+<!-- LATER（卒業したあとのこと） -->
+<section class="sec later" id="later">
+  <div class="wrap later-in">
+    <h2 class="rv"><span>いつか夜を卒業しても、</span><br><span>あなたの名前が力になるように。</span></h2>
+    <p class="later-lead rv">自分のお店を持ちたい。ブランドをつくりたい。そう思ったときに、あなたのことをもう知っている人がいたら、きっと心強いはずです。</p>
+    <ol class="later-steps">
+      <li class="rv"><span class="when">今</span><div><h3>会いに来てもらうきっかけに</h3><p>話し方や人柄が伝わるリールで、まずは今のお店での指名につなげます。</p></div></li>
+      <li class="rv"><span class="when">いつか</span><div><h3>新しいことを始める日の土台に</h3><p>リールを見てあなたを好きになってくれた人に、次に始めることも、自分の言葉で届けられます。</p></div></li>
+    </ol>
+    <p class="later-end rv"><span>まだ何も決まっていなくても大丈夫。</span><br><span>やってみたいことがあれば、</span><span>撮影のときに聞かせてください。</span></p>
+    <p class="small rv">フォロワーの数や、その後のお仕事の成果をお約束するものではありません。</p>
   </div>
 </section>
 
